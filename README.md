@@ -94,7 +94,14 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken voor 1<sup>e</sup> voortgang</summary>
 
   ### Stand van zaken
-  hier dit ging goed & dit was lastig (neem ook screenshots op van delen van je website en code)
+  
+  Ik ben begonnen met het maken van een breakdown schets, dit ging wel oke. Er zijn wat dingen waar ik overtwijfel zoals bepaalde list tags. Als ik vast liep ben ik via inspecteren gaan kijken naar de code, er waren erg veel divs maar ook soms wat handige html elementen zoals de h2s en h3s. Dus ik heb ook een aantal dingen via de bestaande code kunnen invullen en als ik niet zeker wist welke tag het precies is zocht ik het op dmv bijvoorbeeld "html detail tag".
+
+  In vs code hadden we al een structuur van de html gekregen dus ik hoefde geen !tab te doen. Daarna wilde ik als eerst al wat afbeeldingen, iconen en fonts gaan opslaan maar dit leek mij nu even onnodig tijd te kosten en ik wilde graag beginnen met wat code. Dus ik ben ik begonnen met een navigatie menu opdracht, daarna ben ik die code een beetje gaan overnemen, waar ik zelf wat aan heb. Terwijl ik daarmee bezig was ben ik iconen gaan pakken en afbeeldingen gaan opslaan ipv alles van te voren doen, ook zodat ik zelf wat meer overzicht behoud en het niet weer opnieuw moet gaan zoeken en vergeet.
+  Terwijl ik de navigatie probeerde te maken maakte ik een simpele fout ik had namelijk de tekst buiten de <a> tag geplaatst ipv erin
+  <img src="readme-images/code_nav-voorbeeld.png" width="375px" alt="navigatie voorbeeld opdracht">
+  <img src="readme-images/code_nav.png" width="375px" alt="navigatie eigen code">
+
 
 
   ### Agenda voor meeting
