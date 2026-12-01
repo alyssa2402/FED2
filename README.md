@@ -40,11 +40,11 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   https://www.rimowa.com/nl/nl/home
 
   #### Screenshot(s) van de eerste pagina (small screen): 
-  hier de naam van de pagina  
+  Home pagina
   <img src="readme-images/rimowa_home.jpg" width="375px" alt="Home pagina Rimowa">
 
   #### Screenshot(s) van de tweede pagina (small screen):
-  hier de naam van de pagina  
+  Product pagina
   <img src="readme-images/rimowa_product.jpg" width="375px" alt="Product pagina Rimowa">
  
 </details>
