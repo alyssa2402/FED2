@@ -68,14 +68,19 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 <details>
   <summary>uitwerken na afloop 3<sup>e</sup> werkgroep</summary>
 
-  ### de hele pagina: 
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van de hele pagina">
+  ### Home pagina (zonder herhaling): 
+  <img src="readme-images/breakdown_home-ingekort.jpg" width="375px" alt="breakdown van de hele pagina">
+  
+  ### Product pagina: 
+  <img src="readme-images/breakdown_product.jpg" width="375px" alt="breakdown van de hele pagina">
 
-  ### dynamisch deel (bijv menu): 
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van een dynamisch deel">
+  
 
-  ### wellicht nog een dynamisch deel (bijv filter): 
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van nog een dynamisch deel">
+  ### dynamisch deel bijv menu: 
+  <img src="readme-images/breakdown_menu.jpg" width="375px" alt="breakdown van een dynamisch deel">
+
+  ### Uitklap: 
+  <img src="readme-images/breakdown_product-detail.jpg" width="375px" alt="breakdown van nog een dynamisch deel">
 
 </details>
 
