@@ -41,11 +41,11 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 
   #### Screenshot(s) van de eerste pagina (small screen): 
   hier de naam van de pagina  
-  <img src="readme-images/rimowa_home.jpg" width="375px" alt="Home pagina Rimowa">
+  <img src="readme-images/rimowa_home.jpeg" width="375px" alt="Home pagina Rimowa">
 
   #### Screenshot(s) van de tweede pagina (small screen):
   hier de naam van de pagina  
-  <img src="readme-images/rimowa_product.jpg" width="375px" alt="Product pagina Rimowa">
+  <img src="readme-images/rimowa_product.jpeg" width="375px" alt="Product pagina Rimowa">
  
 </details>
 
