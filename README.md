@@ -250,7 +250,12 @@ Bepaalde gebruikte html tags in de schets
 
   1. https://web.dev/learn/design?utm_source=chatgpt.com
   2. https://courses.kevinpowell.co/p/courses/conquering-responsive-layouts/233002-introduction/1007801-my-editor-and-a-useful-extension
-  3. bron 2
-  4. ...
+  3. https://mimo.org/tutorials/html/how-to-add-a-video-in-html
+  4. https://mimo.org/tutorials/html/how-to-add-a-video-in-html 
+	5. https://www.geeksforgeeks.org/html/html-autoplay-attribute
+  6. https://www.w3schools.com/tags/att_video_autoplay.asp
+  7. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/video
+  8. https://css-tricks.com/what-does-playsinline-mean-in-web-video/
+  9. 
 
 </details>
